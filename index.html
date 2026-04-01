@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formulaire</title>
+
+
+</head>
+
+<body>
+    <h1>nous lançons une grande enquete sur les anciens stagiaires</h1>
+    <p>meerci de nous repondre</p>
+
+    <form action="http://bienvu.net/script.php" method="get">
+
+        <fieldset>
+            <legend>vos coordonnées</legend>
+            <table>
+                <tr>
+                <td> <label for="nom"> votre nom</label></td>
+                <td><input type="text" id="nom" name="nom"></td>
+                </tr>
+
+                <tr>
+                    <td> <label for="prenom"> votre prenom</label></td>
+                    <td><input type="text" id="prenom" name="prenom"></td>
+                </tr>
+
+                <tr>
+                    <td> <label for="Dn"> date de naissance</label></td>
+                    <td><input type="text" id="Dn" name="Dn"></td>
+                </tr>
+
+                <tr>
+                    <td> <label for="adresse">adresse </label></td>
+                    <td><input type="text" id="adresse" name="adresse"></td>
+                </tr>
+
+                <tr>
+                    <td> <label for="ville">ville </label></td>
+                    <td><input type="text" id="ville" name="ville"></td>
+                </tr>
+
+                <tr>
+                    <td> <label for="Cpostal">code postal</label></td>
+                    <td><input type="text" id="Cpostal" name="Cpostal"></td>
+                </tr>
+
+                <tr>
+                    <td> <label for="email">email </label></td>
+                    <td><input type="text" id="email" name="email"></td>
+                </tr>
+
+            </table>
+        </fieldset>
+        <br>
+        <fieldset> <!--comme c'est des boutons radio il faut mettre le même nom-->
+            <label for="H">vous etes un homme</label>
+            <input type="radio" name="genre" id="H">
+
+            <label for="F">vous etes un homme</label>
+            <input type="radio" name="genre" id="F">
+        </fieldset>
+        <br>
+        <select name="metier">
+            <option id="metier" value="developpeur" selected="selected">developpeur</option>
+            <option value="autre">autre</option>
+        </select>
+
+        <label for="option"> si vous avez repondu autre preciser : </label>
+        <input type="text" id="option" name="option">
+        <br> <br>
+        <select name="chiffre" id=" chiffre">
+            <option value="&lsaquo;1000" selected="selected">&lsaquo;1000£</option>
+            <option value="1000">1000£</option>
+        </select>
+        <br>
+        <label for="annee">En quelle année avez vous suivie votre stage afpa : </label>
+        <input type="text" id="annee" name="annee">
+
+        <br>
+        <textarea name="com" rows="5">
+           vos commentaire
+        </textarea> <!--rows sert a definir le nombre de ligne dasns la zone de saisie
+            cols quant a lui sert a definir le nombre de caractere par ligne.-->
+
+        <p>merci d'avoir repondu au questionnaire</p>
+
+        <br>
+
+        <input type="submit" value="envoyez"> <input type="reset" value="annuler">
+    </form>
+</body>
+</html>
